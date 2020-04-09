@@ -1,7 +1,7 @@
 * [Installation Guide](Installation-Guide)
-* [Custom Configuration](Custom-Configuration)
-* [Frequently Asked Questions](Frequently-Asked-Questions)
-* [Contributor Credits](Contributor-Credits)
+* [Custom Config](Custom-Configuration)
+* [FAQ](Frequently-Asked-Questions)
+* [Credits](Contributor-Credits)
 ***
 * [Stargate Carter Pack Wiki](../wiki/)
 * [Download & Installation](Download-&-Installation/)
