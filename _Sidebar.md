@@ -1,3 +1,4 @@
+* [Installation Guide](Installation-Guide)
 * [FAQ](Frequently-Asked-Questions)
 * [Credits](Contributor-Credits)
 ***
