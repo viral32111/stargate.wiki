@@ -155,3 +155,10 @@ This is all the users *(which I know of)* that have contributed to the Carter's 
 	* [3 new alarm sounds](https://github.com/conspiracy-servers/stargate/commit/0f9cae0e290f65809396703abcd700751e6ffd7c) (originally from [#4](https://github.com/RafaelDeJongh/cap_resources/pull/4)).
 * [TheSkagraTwo](https://github.com/TheSkagraTwo)
 	* [Atlantis gate bug fixes](https://github.com/conspiracy-servers/stargate/commit/ffc0b9ae834d7c46b58dff5b1bd175d61261dba6) (originally from [#89](https://github.com/RafaelDeJongh/cap/pull/89)).
+
+## Credit for custom fonts
+
+* [Anquietas](http://www.thescifiworld.net/downloads/fonts/anquietas.ttf) is provided by The Sci-Fi World.
+* [Quiver](http://www.fonts101.com/fonts/view/Uncategorized/38351/Quiver) is provided by Fonts 101.
+* [Stargate Address Glyphs Atl](resource/fonts/stargate_atlantis.ttf) created by [AlexALX](https://github.com/AlexALX).
+* Some fonts were edited by [AlexALX](https://github.com/AlexALX).
