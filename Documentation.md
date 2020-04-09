@@ -28,3 +28,11 @@ Wiremod Expression 2 is scripting language created by Wire Team what allow you t
 ### What is Starfall?
 
 Starfall is a Lua sandbox for Garry's mod. It allows players to write Lua scripts for the server without exposing server functionality that could be used maliciously. Since it works with Lua code directly, it's much faster than similar projects like E2 or Lemongate.
+
+### Font Explanation
+* [Stargate Address Glyphs SG1](resource/fonts/stargate_sg1.ttf) - For SG-1 stargates.
+* [Stargate Address Glyphs Concept](resource/fonts/stargate_concept.ttf) - For SG-1 stargates with Earth point of origin.
+* [Stargate Address Glyphs U](resource/fonts/stargate_universe.ttf) - For universe stargates with universe DHD symbol order.
+* [Stargate Address Glyphs Atl](resource/fonts/stargate_atlantis.ttf) - For Atlantis stargates.
+* [Quiver](resource/fonts/quiver.ttf) - Digital font for the GDO.
+* [Anquietas](resource/fonts/anquietas.ttf) - All entities/tools/weapons using ancient writing.
