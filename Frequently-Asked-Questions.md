@@ -8,4 +8,4 @@ This fork currently isn't on the Steam Workshop, however you can find the origin
 
 ### How do I install this addon?
 
-Instructions to assist with downloading & installing this addon is available [here](Installation).
+Instructions to assist with downloading & installing this addon is available [here](Installation-Guide).
