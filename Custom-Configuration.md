@@ -6,3 +6,7 @@ For example, if you want to increase the ZPM's maximum capacity, then your custo
 [zpm_mk3]
 capacity = 10000000
 ```
+
+## Gatespawner Folders
+* [gatespawner_group_maps](https://github.com/conspiracy-servers/stargate/blob/master/lua/data/gatespawner_group_maps) is for the group system.
+* [gatespawner_maps](https://github.com/conspiracy-servers/stargate/blob/master/lua/data/gatespawner_maps) is for the galaxy system.
