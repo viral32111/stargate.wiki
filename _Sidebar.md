@@ -1,3 +1,6 @@
+* [FAQ](Frequently-Asked-Questions)
+* [Credits](Contributor-Credits)
+***
 * [Stargate Carter Pack Wiki](../wiki/)
 * [Download & Installation](Download-&-Installation/)
 * [Teleportation Systems](Teleportation-Systems/)
