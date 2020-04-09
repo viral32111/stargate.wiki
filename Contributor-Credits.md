@@ -160,5 +160,5 @@ This is all the users *(which I know of)* that have contributed to the Carter's 
 
 * [Anquietas](http://www.thescifiworld.net/downloads/fonts/anquietas.ttf) is provided by The Sci-Fi World.
 * [Quiver](http://www.fonts101.com/fonts/view/Uncategorized/38351/Quiver) is provided by Fonts 101.
-* [Stargate Address Glyphs Atl](resource/fonts/stargate_atlantis.ttf) created by [AlexALX](https://github.com/AlexALX).
+* [Stargate Address Glyphs Atl](https://github.com/conspiracy-servers/stargate/blob/master/resource/fonts/stargate_atlantis.ttf) created by [AlexALX](https://github.com/AlexALX).
 * Some fonts were edited by [AlexALX](https://github.com/AlexALX).
