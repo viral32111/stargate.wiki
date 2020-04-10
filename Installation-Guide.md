@@ -1,6 +1,11 @@
-As this is a fork, the [original installation guide](https://github.com/RafaelDeJongh/cap/blob/master/INSTALLATION.md) doesn't apply. Instead, please follow the new guide below.
-
 ## Stargate
+
+### Workshop
+1. Visit [this](https://steamcommunity.com/sharedfiles/filedetails/?id=2055587876) Steam Worksop page.
+2. Click the green subscribe button.
+3. Launch Garry's Mod and allow the addon to download.
+
+### GitHub
 
 1. Download the [latest release](https://github.com/conspiracy-servers/stargate/releases/latest/download/stargate.zip) of the addon (please don't clone or download a ZIP of the repository as changes made directly to the repository can unstable).
 2. Open up the zipped archive using your preferred archive utility (WinRAR, 7-Zip, etc)
