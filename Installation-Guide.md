@@ -8,11 +8,7 @@
 ### GitHub
 
 1. Download the [latest release](https://github.com/conspiracy-servers/stargate/releases/latest/download/stargate.gma) of the addon (please don't clone or download a ZIP of the repository as changes made directly to the repository can unstable).
-2. Open up the zipped archive using your preferred archive utility (WinRAR, 7-Zip, etc)
-3. Create a new folder inside your Garry's Mod addons folder (check the [sidenotes](#sidenotes) for where this folder is on your system).
-4. Extract the contents of the zipped archive into the folder you just created.
-
-Once these steps are completed, you can close your archiving utility and delete the `stargate.zip` file. If you haven't installed [Wiremod](#wiremod) or [Spacebuild](#spacebuild), please proceed to those steps below.
+2. Place the downloaded `stargate.gma` file into your Garry's Mod addons folder (check the [sidenotes](#sidenotes) for where this folder is on your system).
 
 ## Wiremod
 
